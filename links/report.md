@@ -15,10 +15,15 @@
   - web archive: https://webarchive.nationalarchives.gov.uk/ukgwa/*/https://www.brighton-hove.gov.uk/sites/default/files/2024-11/List%20of%20Assets%20of%20Community%20Value%20%201%20Nov%2024_.pdf
   - used in `consideration/assets-of-community-value.md`
 
-## Not public (needs a sign in) (9)
+## Not public (needs a sign in) (10)
 
 A 403 can also mean the site refuses automated checks. Open those links in a private browser window to confirm.
 
+### bills.parliament.uk
+
+- https://bills.parliament.uk/bills/3569
+  - ` HTTP 403 `
+  - used in `consideration/3g-4g-5g-coverage.md`
 ### historicengland.org.uk
 
 - https://historicengland.org.uk/content/data-downloads-gis/battlefields/
